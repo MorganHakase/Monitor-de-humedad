@@ -1,0 +1,38 @@
+# ================= SEGURIDAD Y CREDENCIALES =================
+# Firebase config (usar google-services.json.example como plantilla)
+**/google-services.json
+
+# Keystores y firmas de Android
+*.jks
+*.keystore
+*.p12
+key.properties
+
+# Variables de entorno y secretos
+.env
+.env.*
+secrets.*
+
+# ================= ANDROID / GRADLE / IDE =================
+**/local.properties
+**/.gradle/
+**/build/
+**/.idea/
+**/captures/
+**/.cxx/
+**/.externalNativeBuild/
+*.iml
+*.apk
+*.aab
+
+# ================= ARDUINO / ESP32 =================
+# Librerías de terceros (instalar desde Library Manager)
+esp32-firmware/libraries/
+*.bin
+*.elf
+*.map
+
+# ================= SISTEMA OPERATIVO =================
+.DS_Store
+Thumbs.db
+desktop.ini
